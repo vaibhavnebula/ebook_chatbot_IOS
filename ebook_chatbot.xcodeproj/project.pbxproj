@@ -1,0 +1,674 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		8992399F2F2A233B0047725B /* SwiftMath in Frameworks */ = {isa = PBXBuildFile; productRef = 8992399E2F2A233B0047725B /* SwiftMath */; };
+		89C89AAC2F5F09B800E01CE2 /* SVGKit in Frameworks */ = {isa = PBXBuildFile; productRef = 89C89AAB2F5F09B800E01CE2 /* SVGKit */; };
+		89C89AAE2F5F09B800E01CE2 /* SVGKitSwift in Frameworks */ = {isa = PBXBuildFile; productRef = 89C89AAD2F5F09B800E01CE2 /* SVGKitSwift */; };
+		89F71EB82F4DA8E6004A8AB3 /* libsqlite3.tbd in Frameworks */ = {isa = PBXBuildFile; fileRef = 89F71EB72F4DA8E6004A8AB3 /* libsqlite3.tbd */; };
+		D0C92A6A776EF01870149932 /* Pods_ebook_chatbot.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 2B66C7C4293B0B311B502A0F /* Pods_ebook_chatbot.framework */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		8986F9962F20AC1F00F0062F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8986F9772F20AC1C00F0062F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8986F97E2F20AC1C00F0062F;
+			remoteInfo = ebook_chatbot;
+		};
+		8986F9A02F20AC1F00F0062F /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 8986F9772F20AC1C00F0062F /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 8986F97E2F20AC1C00F0062F;
+			remoteInfo = ebook_chatbot;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		2B66C7C4293B0B311B502A0F /* Pods_ebook_chatbot.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = Pods_ebook_chatbot.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		4BADEC35F96DB642A5DA5288 /* Pods-ebook_chatbot.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ebook_chatbot.release.xcconfig"; path = "Target Support Files/Pods-ebook_chatbot/Pods-ebook_chatbot.release.xcconfig"; sourceTree = "<group>"; };
+		8986F97F2F20AC1C00F0062F /* ebook_chatbot.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = ebook_chatbot.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		8986F9952F20AC1F00F0062F /* ebook_chatbotTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ebook_chatbotTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		8986F99F2F20AC1F00F0062F /* ebook_chatbotUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = ebook_chatbotUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		89F71EB72F4DA8E6004A8AB3 /* libsqlite3.tbd */ = {isa = PBXFileReference; lastKnownFileType = "sourcecode.text-based-dylib-definition"; name = libsqlite3.tbd; path = usr/lib/libsqlite3.tbd; sourceTree = SDKROOT; };
+		8F2614C10BF97ADF07F7F65D /* Pods-ebook_chatbot.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-ebook_chatbot.debug.xcconfig"; path = "Target Support Files/Pods-ebook_chatbot/Pods-ebook_chatbot.debug.xcconfig"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		8986F9A72F20AC1F00F0062F /* Exceptions for "ebook_chatbot" folder in "ebook_chatbot" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Info.plist,
+			);
+			target = 8986F97E2F20AC1C00F0062F /* ebook_chatbot */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		8986F9812F20AC1C00F0062F /* ebook_chatbot */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				8986F9A72F20AC1F00F0062F /* Exceptions for "ebook_chatbot" folder in "ebook_chatbot" target */,
+			);
+			path = ebook_chatbot;
+			sourceTree = "<group>";
+		};
+		8986F9982F20AC1F00F0062F /* ebook_chatbotTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ebook_chatbotTests;
+			sourceTree = "<group>";
+		};
+		8986F9A22F20AC1F00F0062F /* ebook_chatbotUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = ebook_chatbotUITests;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		8986F97C2F20AC1C00F0062F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				89F71EB82F4DA8E6004A8AB3 /* libsqlite3.tbd in Frameworks */,
+				8992399F2F2A233B0047725B /* SwiftMath in Frameworks */,
+				89C89AAE2F5F09B800E01CE2 /* SVGKitSwift in Frameworks */,
+				89C89AAC2F5F09B800E01CE2 /* SVGKit in Frameworks */,
+				D0C92A6A776EF01870149932 /* Pods_ebook_chatbot.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8986F9922F20AC1F00F0062F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8986F99C2F20AC1F00F0062F /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		413E5A8544EC85E5C59B22C9 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				89F71EB72F4DA8E6004A8AB3 /* libsqlite3.tbd */,
+				2B66C7C4293B0B311B502A0F /* Pods_ebook_chatbot.framework */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		8986F9762F20AC1C00F0062F = {
+			isa = PBXGroup;
+			children = (
+				8986F9812F20AC1C00F0062F /* ebook_chatbot */,
+				8986F9982F20AC1F00F0062F /* ebook_chatbotTests */,
+				8986F9A22F20AC1F00F0062F /* ebook_chatbotUITests */,
+				8986F9802F20AC1C00F0062F /* Products */,
+				A63E5EBEECC129B01D1DEECE /* Pods */,
+				413E5A8544EC85E5C59B22C9 /* Frameworks */,
+			);
+			sourceTree = "<group>";
+		};
+		8986F9802F20AC1C00F0062F /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				8986F97F2F20AC1C00F0062F /* ebook_chatbot.app */,
+				8986F9952F20AC1F00F0062F /* ebook_chatbotTests.xctest */,
+				8986F99F2F20AC1F00F0062F /* ebook_chatbotUITests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		A63E5EBEECC129B01D1DEECE /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				8F2614C10BF97ADF07F7F65D /* Pods-ebook_chatbot.debug.xcconfig */,
+				4BADEC35F96DB642A5DA5288 /* Pods-ebook_chatbot.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		8986F97E2F20AC1C00F0062F /* ebook_chatbot */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8986F9A82F20AC1F00F0062F /* Build configuration list for PBXNativeTarget "ebook_chatbot" */;
+			buildPhases = (
+				374B29A64F486A6784A8B835 /* [CP] Check Pods Manifest.lock */,
+				8986F97B2F20AC1C00F0062F /* Sources */,
+				8986F97C2F20AC1C00F0062F /* Frameworks */,
+				8986F97D2F20AC1C00F0062F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				8986F9812F20AC1C00F0062F /* ebook_chatbot */,
+			);
+			name = ebook_chatbot;
+			productName = ebook_chatbot;
+			productReference = 8986F97F2F20AC1C00F0062F /* ebook_chatbot.app */;
+			productType = "com.apple.product-type.application";
+		};
+		8986F9942F20AC1F00F0062F /* ebook_chatbotTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8986F9AD2F20AC1F00F0062F /* Build configuration list for PBXNativeTarget "ebook_chatbotTests" */;
+			buildPhases = (
+				8986F9912F20AC1F00F0062F /* Sources */,
+				8986F9922F20AC1F00F0062F /* Frameworks */,
+				8986F9932F20AC1F00F0062F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8986F9972F20AC1F00F0062F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8986F9982F20AC1F00F0062F /* ebook_chatbotTests */,
+			);
+			name = ebook_chatbotTests;
+			productName = ebook_chatbotTests;
+			productReference = 8986F9952F20AC1F00F0062F /* ebook_chatbotTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		8986F99E2F20AC1F00F0062F /* ebook_chatbotUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 8986F9B02F20AC1F00F0062F /* Build configuration list for PBXNativeTarget "ebook_chatbotUITests" */;
+			buildPhases = (
+				8986F99B2F20AC1F00F0062F /* Sources */,
+				8986F99C2F20AC1F00F0062F /* Frameworks */,
+				8986F99D2F20AC1F00F0062F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				8986F9A12F20AC1F00F0062F /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				8986F9A22F20AC1F00F0062F /* ebook_chatbotUITests */,
+			);
+			name = ebook_chatbotUITests;
+			productName = ebook_chatbotUITests;
+			productReference = 8986F99F2F20AC1F00F0062F /* ebook_chatbotUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		8986F9772F20AC1C00F0062F /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1610;
+				LastUpgradeCheck = 1610;
+				TargetAttributes = {
+					8986F97E2F20AC1C00F0062F = {
+						CreatedOnToolsVersion = 16.1;
+					};
+					8986F9942F20AC1F00F0062F = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 8986F97E2F20AC1C00F0062F;
+					};
+					8986F99E2F20AC1F00F0062F = {
+						CreatedOnToolsVersion = 16.1;
+						TestTargetID = 8986F97E2F20AC1C00F0062F;
+					};
+				};
+			};
+			buildConfigurationList = 8986F97A2F20AC1C00F0062F /* Build configuration list for PBXProject "ebook_chatbot" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 8986F9762F20AC1C00F0062F;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				8992399D2F2A233B0047725B /* XCRemoteSwiftPackageReference "SwiftMath" */,
+				89C89AAA2F5F09B800E01CE2 /* XCRemoteSwiftPackageReference "SVGKit" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = 8986F9802F20AC1C00F0062F /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				8986F97E2F20AC1C00F0062F /* ebook_chatbot */,
+				8986F9942F20AC1F00F0062F /* ebook_chatbotTests */,
+				8986F99E2F20AC1F00F0062F /* ebook_chatbotUITests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		8986F97D2F20AC1C00F0062F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8986F9932F20AC1F00F0062F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8986F99D2F20AC1F00F0062F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		374B29A64F486A6784A8B835 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-ebook_chatbot-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		8986F97B2F20AC1C00F0062F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8986F9912F20AC1F00F0062F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		8986F99B2F20AC1F00F0062F /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		8986F9972F20AC1F00F0062F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8986F97E2F20AC1C00F0062F /* ebook_chatbot */;
+			targetProxy = 8986F9962F20AC1F00F0062F /* PBXContainerItemProxy */;
+		};
+		8986F9A12F20AC1F00F0062F /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 8986F97E2F20AC1C00F0062F /* ebook_chatbot */;
+			targetProxy = 8986F9A02F20AC1F00F0062F /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		8986F9A92F20AC1F00F0062F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 8F2614C10BF97ADF07F7F65D /* Pods-ebook_chatbot.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UKNDN3HGJ3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ebook_chatbot/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AnywhereCommerce.ebook-chatbot";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8986F9AA2F20AC1F00F0062F /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 4BADEC35F96DB642A5DA5288 /* Pods-ebook_chatbot.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = UKNDN3HGJ3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = ebook_chatbot/Info.plist;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchStoryboardName = LaunchScreen;
+				INFOPLIST_KEY_UIMainStoryboardFile = Main;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = "UIInterfaceOrientationPortrait UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AnywhereCommerce.ebook-chatbot";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		8986F9AB2F20AC1F00F0062F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG $(inherited)";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		8986F9AC2F20AC1F00F0062F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				ASSETCATALOG_COMPILER_GENERATE_SWIFT_ASSET_SYMBOL_EXTENSIONS = YES;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		8986F9AE2F20AC1F00F0062F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LBGKUUD5PF;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AnywhereCommerce.ebook-chatbotTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ebook_chatbot.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ebook_chatbot";
+			};
+			name = Debug;
+		};
+		8986F9AF2F20AC1F00F0062F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LBGKUUD5PF;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.1;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AnywhereCommerce.ebook-chatbotTests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ebook_chatbot.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/ebook_chatbot";
+			};
+			name = Release;
+		};
+		8986F9B12F20AC1F00F0062F /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LBGKUUD5PF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AnywhereCommerce.ebook-chatbotUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ebook_chatbot;
+			};
+			name = Debug;
+		};
+		8986F9B22F20AC1F00F0062F /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = LBGKUUD5PF;
+				GENERATE_INFOPLIST_FILE = YES;
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = "AnywhereCommerce.ebook-chatbotUITests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_TARGET_NAME = ebook_chatbot;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		8986F97A2F20AC1C00F0062F /* Build configuration list for PBXProject "ebook_chatbot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8986F9AB2F20AC1F00F0062F /* Debug */,
+				8986F9AC2F20AC1F00F0062F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8986F9A82F20AC1F00F0062F /* Build configuration list for PBXNativeTarget "ebook_chatbot" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8986F9A92F20AC1F00F0062F /* Debug */,
+				8986F9AA2F20AC1F00F0062F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8986F9AD2F20AC1F00F0062F /* Build configuration list for PBXNativeTarget "ebook_chatbotTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8986F9AE2F20AC1F00F0062F /* Debug */,
+				8986F9AF2F20AC1F00F0062F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		8986F9B02F20AC1F00F0062F /* Build configuration list for PBXNativeTarget "ebook_chatbotUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				8986F9B12F20AC1F00F0062F /* Debug */,
+				8986F9B22F20AC1F00F0062F /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		8992399D2F2A233B0047725B /* XCRemoteSwiftPackageReference "SwiftMath" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/mgriebling/SwiftMath.git";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 1.7.3;
+			};
+		};
+		89C89AAA2F5F09B800E01CE2 /* XCRemoteSwiftPackageReference "SVGKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/SVGKit/SVGKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 3.0.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		8992399E2F2A233B0047725B /* SwiftMath */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 8992399D2F2A233B0047725B /* XCRemoteSwiftPackageReference "SwiftMath" */;
+			productName = SwiftMath;
+		};
+		89C89AAB2F5F09B800E01CE2 /* SVGKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 89C89AAA2F5F09B800E01CE2 /* XCRemoteSwiftPackageReference "SVGKit" */;
+			productName = SVGKit;
+		};
+		89C89AAD2F5F09B800E01CE2 /* SVGKitSwift */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 89C89AAA2F5F09B800E01CE2 /* XCRemoteSwiftPackageReference "SVGKit" */;
+			productName = SVGKitSwift;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 8986F9772F20AC1C00F0062F /* Project object */;
+}
